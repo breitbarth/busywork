@@ -20,7 +20,7 @@ Repositories not marked as forks can still contain third-party coursework, examp
 | [AzureML](https://github.com/breitbarth/AzureML) | Machine-learning workshop | Predict the kind of iris from flower measurements. See the workshop notes for help with the older code. |
 | [installkaliandmetasploit](https://github.com/breitbarth/installkaliandmetasploit) | Learning materials | Downloading Metasploitable on Windows.pdf, Installing Kali Linux On Windows.pdf |
 | [Intro_to_NLP](https://github.com/breitbarth/Intro_to_NLP) | Natural language processing workshop | Learn from movie reviews labeled positive or negative, then compare the model’s guesses with other reviewers’ opinions. |
-| [ParseHub](https://github.com/breitbarth/ParseHub) | Data exports | Two saved tables from an earlier ParseHub exercise. |
+| [ParseHub](https://github.com/breitbarth/ParseHub) | Data collection exercise | In 2020, Aaron used ParseHub to turn a faculty directory into a spreadsheet. [Try the three-row fictional sample](https://github.com/breitbarth/ParseHub/blob/master/examples/faculty-directory-sample.csv) and see which fields were left blank. |
 | [pys-list](https://github.com/breitbarth/pys-list) | Python experiment | [Walk through three listings](https://github.com/breitbarth/pys-list#follow-three-listings) to see how counting a repeated price once changes the average. |
 | [python-sirajnet](https://github.com/breitbarth/python-sirajnet) | Python experiment | Give it a sentence and it swaps some words for synonyms at random. |
 | [whatever](https://github.com/breitbarth/whatever) | Resource collection | Reading lists for computer science, design, mathematics, and physics. |
@@ -35,7 +35,7 @@ A placeholder has only a README in the inspected default branch. An empty reposi
 | [covid](https://github.com/breitbarth/covid) | Empty repository | Created in 2020. GitHub still listed no files at the December 7 review. |
 | [data110_raw](https://github.com/breitbarth/data110_raw) | Empty repository | An empty course repository for Data 110. |
 | [ggu_data_110_ML_NLP](https://github.com/breitbarth/ggu_data_110_ML_NLP) | Course placeholder | A note about planned data and language projects, with links to two workshops. |
-| [Parse](https://github.com/breitbarth/Parse) | Project placeholder | A single note about planned ParseHub projects. |
+| [Parse](https://github.com/breitbarth/Parse) | Project note | An early note that now points to the [ParseHub exercise and sample](https://github.com/breitbarth/ParseHub). |
 
 ## Forked reference material
 
@@ -84,7 +84,6 @@ For the account overview, open [breitbarth](https://github.com/breitbarth). For 
 
 ## Curation queue (documentation only)
 
-- Review ParseHub and other historical data exports for personal information, redistribution rights and secrets before featuring them.
 - Empty repositories and placeholders (including ggu_data_110_ML_NLP and aaron.github.io) are archive candidates after owner review; preserve references and history.
 - Keep upstream forks clearly attributed and outside the original-work showcase. Do not alter their license or present them as original creations.
 - Account-level archiving, deletion, renaming and pinning have not been performed. Use the [curated original-work portfolio](https://github.com/breitbarth/breitbarth/blob/main/PORTFOLIO.md) as the primary entry point.

@@ -18,6 +18,8 @@ Pick a question and open its notebook to read the worked example on GitHub. Both
 
 The documentation review covered the notebook code. Both notebooks use older software, and the review did not run either one from start to finish or measure fresh accuracy scores. Before running them, read the [iris notebook notes](https://github.com/breitbarth/AzureML/blob/master/COMPATIBILITY.md) or the [movie review notebook notes](https://github.com/breitbarth/Intro_to_NLP/blob/main/COMPATIBILITY.md).
 
+For a spreadsheet exercise you can finish in a minute, open the [2020 ParseHub archive](https://github.com/breitbarth/ParseHub). Filter three fictional rows for a missing phone number. The introduction explains why two files with different names turned out to hold the same data.
+
 Each project explanation covers **Process, Problem, Example, Impact, Confirm, and Relevant features**. [Use the same template](PROJECT_TEMPLATE.md) when adding a project: describe the benefit, show a concrete situation, and say what evidence confirms the result.
 
 ## Two forks to build from
