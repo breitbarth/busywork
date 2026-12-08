@@ -15,6 +15,15 @@ The documentation review covered the notebook code. Both notebooks use older sof
 
 Each project explanation covers **Process, Problem, Example, Impact, Confirm, and Relevant features**. [Use the same template](PROJECT_TEMPLATE.md) when adding a project: describe the benefit, show a concrete situation, and say what evidence confirms the result.
 
+## Two forks to build from
+
+These are copies of tools built by other people. Each link below pairs an example from the original authors with a question from Aaron’s portfolio.
+
+| Project | Example from the authors | Something to try |
+| --- | --- | --- |
+| [Manim fork](https://github.com/breitbarth/manim) · [Manim Community](https://github.com/ManimCommunity/manim) | [Arrange six squares in two rows](https://docs.manim.community/en/stable/reference/manim.mobject.mobject.Mobject.html#manim.mobject.mobject.Mobject.arrange_in_grid) | Open [Thought Math](https://breitbarth.github.io/breitbarth/lab/representation.html). Sketch how you would animate seven new pennies appearing around the original nine. Which pennies should stay still? |
+| [NetworkX fork](https://github.com/breitbarth/networkx) · [NetworkX developers](https://github.com/networkx/networkx) | [See how one new connection changes a network](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.components.articulation_points.html) | The authors start with four places where losing one point would split the network. One added connection takes that count to zero. Try drawing a spare path between two points in [The Knot’s network](https://breitbarth.github.io/breitbarth/lab/knot.html) and predict who could still reach whom. |
+
 ## Read the status before judging the work
 
 Learning material demonstrates an area of study. A prototype demonstrates a working slice. A validated result needs an appropriate test, observation, or study. Repository ownership alone does not establish original authorship; upstream workshop credits and fork attribution remain visible.
