@@ -1,6 +1,8 @@
 # Repository Index
 
-A directory of the 39 public repositories on this account as inspected on November 20, 2026. The groups below describe their current contents, rather than treating every repository as a portfolio project.
+Start with the [live portfolio](https://breitbarth.github.io/breitbarth/) to try Aaron’s projects. Use this directory to find older workshops, saved projects, and the people who built the tools they use.
+
+The December 7, 2026 inventory counted 42 public repositories. GitHub marked 27 as forks. The file summaries began with the November 20 review. The [guide to the workshops and forks](README.md) walks through examples you can try.
 
 ## Account navigation
 
@@ -15,11 +17,11 @@ Repositories not marked as forks can still contain third-party coursework, examp
 | Repository | Group | Contents |
 | --- | --- | --- |
 | [academicpages.github.io](https://github.com/breitbarth/academicpages.github.io) | Website template | .gitignore, CHANGELOG.md, CONTRIBUTING.md, Gemfile |
-| [AzureML](https://github.com/breitbarth/AzureML) | Machine-learning workshop | Iris classification and a legacy regression section; read the compatibility notes |
+| [AzureML](https://github.com/breitbarth/AzureML) | Machine-learning workshop | Predict the kind of iris from flower measurements. See the workshop notes for help with the older code. |
 | [installkaliandmetasploit](https://github.com/breitbarth/installkaliandmetasploit) | Learning materials | Downloading Metasploitable on Windows.pdf, Installing Kali Linux On Windows.pdf |
-| [Intro_to_NLP](https://github.com/breitbarth/Intro_to_NLP) | Natural language processing workshop | Text preparation, vectorization, and sentiment classification; multiple notebook copies retained |
+| [Intro_to_NLP](https://github.com/breitbarth/Intro_to_NLP) | Natural language processing workshop | Learn from movie reviews labeled positive or negative, then compare the model’s guesses with other reviewers’ opinions. |
 | [ParseHub](https://github.com/breitbarth/ParseHub) | Data exports | Faculty_run_results.csv, YELP_run_results.csv |
-| [pys-list](https://github.com/breitbarth/pys-list) | Python experiment | main.py |
+| [pys-list](https://github.com/breitbarth/pys-list) | Python experiment | [Walk through three listings](https://github.com/breitbarth/pys-list#follow-three-listings) to see how counting a repeated price once changes the average. |
 | [python-sirajnet](https://github.com/breitbarth/python-sirajnet) | Python experiment | main.py |
 | [whatever](https://github.com/breitbarth/whatever) | Resource collection | computer-science.md, design.md, mathematics.md, physics.md |
 
@@ -30,7 +32,7 @@ A placeholder has only a README in the inspected default branch. An empty reposi
 | Repository | Status | Stated purpose |
 | --- | --- | --- |
 | [aaron.github.io](https://github.com/breitbarth/aaron.github.io) | Placeholder | Let's get graphical. |
-| [covid](https://github.com/breitbarth/covid) | Empty repository | No description |
+| [covid](https://github.com/breitbarth/covid) | Empty repository | Created in 2020. GitHub still listed no files at the December 7 review. |
 | [data110_raw](https://github.com/breitbarth/data110_raw) | Empty repository | everything data 110 |
 | [ggu_data_110_ML_NLP](https://github.com/breitbarth/ggu_data_110_ML_NLP) | Placeholder | Intro to ML/NLP Projects and Jupyter Notebooks |
 | [Parse](https://github.com/breitbarth/Parse) | Placeholder | ParseHub Projects |
@@ -41,6 +43,9 @@ These are copies of upstream repositories kept for reference. The upstream proje
 
 | Repository | Upstream | Description |
 | --- | --- | --- |
+| [manim](https://github.com/breitbarth/manim) | [Manim Community](https://github.com/ManimCommunity/manim) | Make animations for math lessons. The guide pairs a grid example with Thought Math. |
+| [networkx](https://github.com/breitbarth/networkx) | [NetworkX developers](https://github.com/networkx/networkx) | Study how points in a network connect. The guide pairs a missing-link exercise with The Knot. |
+| [duckdb-web](https://github.com/breitbarth/duckdb-web) | [DuckDB](https://github.com/duckdb/duckdb-web) | Website, blog, and guides for DuckDB, a tool for asking questions about data. |
 | [Beginner-Network-Pentesting](https://github.com/breitbarth/Beginner-Network-Pentesting) | [hmaverickadams/Beginner-Network-Pentesting](https://github.com/hmaverickadams/Beginner-Network-Pentesting) | Notes for Beginner Network Pentesting Course |
 | [bookmark](https://github.com/breitbarth/bookmark) | [duthaho/bookmark](https://github.com/duthaho/bookmark) | A reading list for programmer |
 | [CursedChrome](https://github.com/breitbarth/CursedChrome) | [mandatoryprogrammer/CursedChrome](https://github.com/mandatoryprogrammer/CursedChrome) | Chrome-extension implant that turns victim Chrome browsers into fully-functional HTTP proxies, allowing you to browse sites as your victims. |
