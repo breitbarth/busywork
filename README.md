@@ -29,14 +29,14 @@ These are copies of tools built by other people. Each link below pairs an exampl
 | [Manim fork](https://github.com/breitbarth/manim) · [Manim Community](https://github.com/ManimCommunity/manim) | [Arrange six squares in two rows](https://docs.manim.community/en/stable/reference/manim.mobject.mobject.Mobject.html#manim.mobject.mobject.Mobject.arrange_in_grid) | Open [Thought Math](https://breitbarth.github.io/breitbarth/lab/representation.html). Sketch how you would animate seven new pennies appearing around the original nine. Which pennies should stay still? |
 | [NetworkX fork](https://github.com/breitbarth/networkx) · [NetworkX developers](https://github.com/networkx/networkx) | [See how one new connection changes a network](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.components.articulation_points.html) | The authors start with four places where losing one point would split the network. One added connection takes that count to zero. Sketch [The Knot’s five points](https://breitbarth.github.io/breitbarth/lab/knot.html) on paper. Draw a spare path and predict which points could still reach one another if a point disappeared. |
 
-### Contributions to develop
+### Examples and contribution drafts
 
-| Project | A focused contribution |
+| Project | What you can see now |
 | --- | --- |
-| [Manim Community](https://github.com/ManimCommunity/manim) | Make a small animation where the original nine marks stay still and the seven new marks appear in an L. Add labels that also work in black and white. Use the grid example above as a starting point. |
-| [NetworkX](https://github.com/networkx/networkx) | Turn the five-point detour into a short teaching example about the direction of a connection. Include the list of reachable points before and after reversing the last arrow so a reader can check a prediction without a drawing. |
-| [marimo gallery](https://github.com/marimo-team/gallery-examples) | Prepare a gallery entry that lets someone predict the size of a penny border, reveal the drawing, and read the same result in words. Use the existing portfolio notebook as the starting file. |
-| [marimo Learn](https://github.com/marimo-team/learn#adding-notebooks) | Propose a beginner lesson about rows, columns, and the shared corner. Include a new rectangle that the learner must solve alone. The maintainers ask contributors to discuss the lesson in an issue before submitting it for review. |
+| Manim | [Watch the penny animation](https://github.com/breitbarth/breitbarth/blob/main/thought-math/experiments/penny-border.gif). The original nine pennies stay put while three appear down one side and four across the bottom. [See the scene on Aaron’s fork](https://github.com/breitbarth/manim/blob/example-penny-border/example_scenes/penny_border.py). |
+| NetworkX | [Compare the four paths](https://github.com/breitbarth/breitbarth/blob/main/research/examples/knot-detour.png). Closing D cuts off E. The direction of the new arrow determines whether the message gets through. [Read the example on Aaron’s fork](https://github.com/breitbarth/networkx/blob/example-directed-detour/examples/basic/plot_directed_detour.py). |
+| marimo gallery | A draft correction makes the requested grid size match the number of points drawn. [See the patch and checks](https://github.com/breitbarth/breitbarth/blob/main/research/examples/UPSTREAM.md#make-the-graph-controls-match-the-drawing). |
+| marimo Learn | A draft Python lesson asks whether growing a rectangle always adds an odd number of pennies. [Try the lesson and read the proposal](https://github.com/breitbarth/breitbarth/blob/main/research/examples/UPSTREAM.md#teach-the-new-border-in-python). |
 
 ## Read the status before judging the work
 
