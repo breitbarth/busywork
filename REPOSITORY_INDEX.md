@@ -2,7 +2,7 @@
 
 Start with the [live portfolio](https://breitbarth.github.io/breitbarth/) to try Aaron’s projects. Use this directory to find older workshops, saved projects, and the people who built the tools they use.
 
-The December 7, 2026 inventory counted 42 public repositories. GitHub marked 27 as forks. The file summaries began with the November 20 review. The [guide to the workshops and forks](README.md) walks through examples you can try.
+An early December 7, 2026 inventory counted 42 public repositories, including 27 forks. A second inventory that evening counted 49 public repositories, including 34 forks. The directory below reflects the second count. The file summaries began with the November 20 review. Open the [guide to the workshops and forks](README.md) to try an example.
 
 ## Account navigation
 
@@ -16,14 +16,14 @@ Repositories not marked as forks can still contain third-party coursework, examp
 
 | Repository | Group | Contents |
 | --- | --- | --- |
-| [academicpages.github.io](https://github.com/breitbarth/academicpages.github.io) | Website template | .gitignore, CHANGELOG.md, CONTRIBUTING.md, Gemfile |
+| [academicpages.github.io](https://github.com/breitbarth/academicpages.github.io) | Website template | Saved Academic Pages template for a researcher’s talks, teaching, and publications. |
 | [AzureML](https://github.com/breitbarth/AzureML) | Machine-learning workshop | Predict the kind of iris from flower measurements. See the workshop notes for help with the older code. |
 | [installkaliandmetasploit](https://github.com/breitbarth/installkaliandmetasploit) | Learning materials | Downloading Metasploitable on Windows.pdf, Installing Kali Linux On Windows.pdf |
 | [Intro_to_NLP](https://github.com/breitbarth/Intro_to_NLP) | Natural language processing workshop | Learn from movie reviews labeled positive or negative, then compare the model’s guesses with other reviewers’ opinions. |
-| [ParseHub](https://github.com/breitbarth/ParseHub) | Data exports | Faculty_run_results.csv, YELP_run_results.csv |
+| [ParseHub](https://github.com/breitbarth/ParseHub) | Data exports | Two saved tables from an earlier ParseHub exercise. |
 | [pys-list](https://github.com/breitbarth/pys-list) | Python experiment | [Walk through three listings](https://github.com/breitbarth/pys-list#follow-three-listings) to see how counting a repeated price once changes the average. |
-| [python-sirajnet](https://github.com/breitbarth/python-sirajnet) | Python experiment | main.py |
-| [whatever](https://github.com/breitbarth/whatever) | Resource collection | computer-science.md, design.md, mathematics.md, physics.md |
+| [python-sirajnet](https://github.com/breitbarth/python-sirajnet) | Python experiment | Give it a sentence and it swaps some words for synonyms at random. |
+| [whatever](https://github.com/breitbarth/whatever) | Resource collection | Reading lists for computer science, design, mathematics, and physics. |
 
 ## Placeholders and empty repositories
 
@@ -31,11 +31,11 @@ A placeholder has only a README in the inspected default branch. An empty reposi
 
 | Repository | Status | Stated purpose |
 | --- | --- | --- |
-| [aaron.github.io](https://github.com/breitbarth/aaron.github.io) | Placeholder | Let's get graphical. |
+| [aaron.github.io](https://github.com/breitbarth/aaron.github.io) | Website placeholder | An early website note with a link to [Aaron’s live portfolio](https://breitbarth.github.io/breitbarth/). |
 | [covid](https://github.com/breitbarth/covid) | Empty repository | Created in 2020. GitHub still listed no files at the December 7 review. |
-| [data110_raw](https://github.com/breitbarth/data110_raw) | Empty repository | everything data 110 |
-| [ggu_data_110_ML_NLP](https://github.com/breitbarth/ggu_data_110_ML_NLP) | Placeholder | Intro to ML/NLP Projects and Jupyter Notebooks |
-| [Parse](https://github.com/breitbarth/Parse) | Placeholder | ParseHub Projects |
+| [data110_raw](https://github.com/breitbarth/data110_raw) | Empty repository | An empty course repository for Data 110. |
+| [ggu_data_110_ML_NLP](https://github.com/breitbarth/ggu_data_110_ML_NLP) | Course placeholder | A note about planned data and language projects, with links to two workshops. |
+| [Parse](https://github.com/breitbarth/Parse) | Project placeholder | A single note about planned ParseHub projects. |
 
 ## Forked reference material
 
@@ -43,6 +43,13 @@ These are copies of upstream repositories kept for reference. The upstream proje
 
 | Repository | Upstream | Description |
 | --- | --- | --- |
+| [keap-sdk](https://github.com/breitbarth/keap-sdk) | [infusionsoft/keap-sdk](https://github.com/infusionsoft/keap-sdk) | Keap client libraries and examples for connecting software to a customer management system. |
+| [domo-python-sdk](https://github.com/breitbarth/domo-python-sdk) | [domoinc/domo-python-sdk](https://github.com/domoinc/domo-python-sdk) | A Python toolkit for working with Domo, including creating and updating datasets. |
+| [rais-image-server](https://github.com/breitbarth/rais-image-server) | [uoregon-libraries/rais-image-server](https://github.com/uoregon-libraries/rais-image-server) | The University of Oregon Libraries’ image server for viewing very large images a small section at a time. |
+| [blits](https://github.com/breitbarth/blits) | [lightning-js/blits](https://github.com/lightning-js/blits) | A framework for building interactive screens with the Lightning rendering engine. |
+| [caption-inspector](https://github.com/breitbarth/caption-inspector) | [Comcast/caption-inspector](https://github.com/Comcast/caption-inspector) | A tool for extracting and reading closed captions in video and caption files. |
+| [equatable](https://github.com/breitbarth/equatable) | [felangel/equatable](https://github.com/felangel/equatable) | A Dart package for comparing two objects by their values, such as two records with the same name. |
+| [tap-ukg-pro-ultipro](https://github.com/breitbarth/tap-ukg-pro-ultipro) | [singer-io/tap-ukg-pro-ultipro](https://github.com/singer-io/tap-ukg-pro-ultipro) | A Singer connector for reading records such as jobs and locations from Ultimate Kronos Group’s workforce software. |
 | [manim](https://github.com/breitbarth/manim) | [Manim Community](https://github.com/ManimCommunity/manim) | Make animations for math lessons. The guide pairs a grid example with Thought Math. |
 | [networkx](https://github.com/breitbarth/networkx) | [NetworkX developers](https://github.com/networkx/networkx) | Study how points in a network connect. The guide pairs a missing-link exercise with The Knot. |
 | [duckdb-web](https://github.com/breitbarth/duckdb-web) | [DuckDB](https://github.com/duckdb/duckdb-web) | Website, blog, and guides for DuckDB, a tool for asking questions about data. |
