@@ -4,10 +4,14 @@ This is the historical learning and reference archive. For original research, bu
 
 ## Explore the learning work
 
-| Repository | Problem and process | Concrete example | Current evidence |
-| --- | --- | --- | --- |
-| [AzureML](https://github.com/breitbarth/AzureML) | Learn how features become predictions, then evaluate on held-out data | Iris flower classification with a k-nearest-neighbors model | Workshop code inspected; legacy compatibility issues documented; no new accuracy result claimed |
-| [Intro_to_NLP](https://github.com/breitbarth/Intro_to_NLP) | Turn text into numerical features and evaluate sentiment classification | Movie-review preparation, vectorization, and logistic regression | Workshop code inspected; older library calls documented; full notebook not rerun |
+Pick a question and open its notebook to read the worked example on GitHub. Both workshops credit Galvanize and Andrew Means.
+
+| Question | Open the example | What to look for |
+| --- | --- | --- |
+| Can you tell which kind of iris you have from four flower measurements? | [Iris notebook](https://github.com/breitbarth/AzureML/blob/master/Intro_to_machine_learning.ipynb) · [Workshop guide](https://github.com/breitbarth/AzureML) | The model looks at three similar flowers to predict the species. The workshop sets aside one in five flowers to check how well the model does on flowers it hasn’t seen. |
+| Can a computer tell whether someone liked a movie? | [Movie review notebook](https://github.com/breitbarth/Intro_to_NLP/blob/main/intro_to_nlp_workshop.ipynb) · [Workshop guide](https://github.com/breitbarth/Intro_to_NLP) | The model learns from words in reviews labeled positive or negative. It then predicts labels for other reviews, so you can compare its guesses with the reviewers’ opinions. |
+
+The documentation review covered the notebook code. Both notebooks use older software, and the review did not run either one from start to finish or measure fresh accuracy scores. Before running them, read the [iris notebook notes](https://github.com/breitbarth/AzureML/blob/master/COMPATIBILITY.md) or the [movie review notebook notes](https://github.com/breitbarth/Intro_to_NLP/blob/main/COMPATIBILITY.md).
 
 Each project explanation covers **Process, Problem, Example, Impact, Confirm, and Relevant features**. [Use the same template](PROJECT_TEMPLATE.md) when adding a project: describe the benefit, show a concrete situation, and say what evidence confirms the result.
 
